@@ -1,0 +1,1 @@
+window.EO_P=window.EO_P||{};(EO_P.C02E=EO_P.C02E||{})["5220000"]=[{"id":"ci408458","n":"2026 럭키칠곡 크리스마스 마켓","k":"행사/축제","pl":"왜관역 광장 및 1번 도로 일원","ps":"2026-12-01","pe":"2027-01-10","tel":"0549793211","url":"https://www.instagram.com/chilgokctf/","img":"http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/035791c720db473a812287ce9b381cec.jpg","s":"ci"}];

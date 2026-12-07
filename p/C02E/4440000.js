@@ -1,0 +1,1 @@
+window.EO_P=window.EO_P||{};(EO_P.C02E=EO_P.C02E||{})["4440000"]=[{"id":"ci412173","n":"2027 영동곶감축제","k":"행사/축제","pl":"영동천 하상주차장 일원","ps":"2027-01-22","pe":"2027-01-24","tel":"0437458922","url":"http://www.ydfesta.com/","img":"http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/ee8e4266d872449886c9b3255dd320af.jpg","s":"ci"}];

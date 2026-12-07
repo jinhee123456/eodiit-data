@@ -1,7 +1,7 @@
 {
  "file_15106385": {
   "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "순번",
    "상호명",
@@ -26,7 +26,7 @@
  },
  "file_3045247": {
   "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "시도",
    "시군",
@@ -56,8 +56,8 @@
   "total": null
  },
  "ld_civil_defense_shelter_info": {
-  "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "개방자치단체코드",
    "관리번호",
@@ -87,21 +87,21 @@
    "최종수정시점"
   ],
   "encoding": "cp949",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-28",
+  "modified": "2026-12-05",
   "nulls": {
    "도로명전체주소|소재지전체주소": 0.0,
    "시설명": 0.0
   },
-  "rows": 18861,
-  "size": 6451964,
+  "rows": 18868,
+  "size": 6454586,
   "total": null
  },
  "ld_fitness_centers": {
-  "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "개방자치단체코드",
    "관리번호",
@@ -139,27 +139,27 @@
    "최종수정시점"
   ],
   "encoding": "cp949",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-29",
+  "modified": "2026-12-06",
   "nulls": {
    "도로명주소|지번주소": 0.0,
    "사업장명": 0.0
   },
-  "rows": 28153,
-  "size": 8656458,
+  "rows": 28167,
+  "size": 8660144,
   "total": null
  },
  "ld_household_waste_info": {
-  "last_stop": "2026-11-30",
+  "last_stop": "2026-12-07",
   "last_stop_why": [
    "빌드 자동화 없음"
   ]
  },
  "ld_performance_halls": {
-  "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "개방자치단체코드",
    "관리번호",
@@ -196,21 +196,21 @@
    "최종수정시점"
   ],
   "encoding": "cp949",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-28",
+  "modified": "2026-12-05",
   "nulls": {
    "도로명주소|지번주소": 0.0,
    "사업장명": 0.0
   },
   "rows": 2844,
-  "size": 839091,
+  "size": 838983,
   "total": null
  },
  "ld_pharmacies": {
-  "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "개방자치단체코드",
    "관리번호",
@@ -238,27 +238,27 @@
    "최종수정시점"
   ],
   "encoding": "cp949",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-28",
+  "modified": "2026-12-05",
   "nulls": {
    "도로명주소|지번주소": 0.0,
    "사업장명": 0.0
   },
-  "rows": 70845,
-  "size": 18795157,
+  "rows": 70865,
+  "size": 18800154,
   "total": null
  },
  "ld_public_restroom_info": {
-  "last_stop": "2026-11-30",
+  "last_stop": "2026-12-07",
   "last_stop_why": [
    "빌드 자동화 없음"
   ]
  },
  "ld_swimming_pools": {
-  "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "개방자치단체코드",
    "관리번호",
@@ -292,21 +292,21 @@
    "최종수정시점"
   ],
   "encoding": "cp949",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-27",
+  "modified": "2026-12-05",
   "nulls": {
    "도로명주소|지번주소": 0.0,
    "사업장명": 0.0
   },
   "rows": 1907,
-  "size": 558841,
+  "size": 558844,
   "total": null
  },
  "std_15012890": {
-  "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "MANAGE_NO",
    "PARK_NM",
@@ -329,7 +329,7 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
   "modified": "2026-06-22",
@@ -337,13 +337,13 @@
    "PARK_NM": 0.0,
    "RDNMADR|LNMADR": 0.0
   },
-  "rows": 18376,
+  "rows": 18558,
   "size": null,
-  "total": 18376
+  "total": 18558
  },
  "std_15012894": {
   "applied": "2026-11-16",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "MRKT_NM",
    "MRKT_TYPE",
@@ -378,8 +378,8 @@
   "total": 1403
  },
  "std_15012896": {
-  "applied": "2026-11-23",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "PRKPLCE_NO",
    "PRKPLCE_NM",
@@ -417,7 +417,7 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-23",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
   "modified": "2026-04-20",
@@ -425,13 +425,13 @@
    "PRKPLCE_NM": 0.0,
    "RDNMADR|LNMADR": 0.0
   },
-  "rows": 19012,
+  "rows": 19699,
   "size": null,
-  "total": 19012
+  "total": 19699
  },
  "std_15013104": {
-  "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "FSTVL_NM",
    "OPAR",
@@ -453,7 +453,7 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
   "modified": "2026-08-20",
@@ -461,13 +461,13 @@
    "FSTVL_NM": 0.0,
    "RDNMADR|LNMADR|OPAR": 0.0
   },
-  "rows": 1372,
+  "rows": 1390,
   "size": null,
-  "total": 1372
+  "total": 1390
  },
  "std_15013106": {
-  "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "EVENT_NM",
    "OPAR",
@@ -498,7 +498,7 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
   "modified": "2026-08-27",
@@ -506,13 +506,13 @@
    "EVENT_NM": 0.0,
    "RDNMADR|LNMADR|OPAR": 0.0
   },
-  "rows": 10562,
+  "rows": 10790,
   "size": null,
-  "total": 10562
+  "total": 10790
  },
  "std_15013109": {
-  "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "LBRRY_NM",
    "CTPRVN_NM",
@@ -544,7 +544,7 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
   "modified": "2026-05-11",
@@ -552,13 +552,13 @@
    "LBRRY_NM": 0.0,
    "RDNMADR": 0.0
   },
-  "rows": 3635,
+  "rows": 3627,
   "size": null,
-  "total": 3635
+  "total": 3627
  },
  "std_15013110": {
-  "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "LCTRE_NM",
    "INSTRCTR_NM",
@@ -589,7 +589,7 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
   "modified": "2026-11-03",
@@ -597,13 +597,13 @@
    "EDC_RDNMADR|OPER_INSTITUTION_NM": 0.0006,
    "LCTRE_NM": 0.0006
   },
-  "rows": 29637,
+  "rows": 30135,
   "size": null,
-  "total": 29637
+  "total": 30135
  },
  "std_15013116": {
   "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "INSTL_NM",
    "INSTL_LC_DESC",
@@ -637,8 +637,8 @@
   "total": 24996
  },
  "std_15013117": {
-  "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "OPEN_FCLTY_NM",
    "OPEN_LC_NM",
@@ -671,7 +671,7 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
   "modified": "2026-09-10",
@@ -679,13 +679,13 @@
    "OPEN_FCLTY_NM": 0.0,
    "RDNMADR|LNMADR": 0.0
   },
-  "rows": 7333,
+  "rows": 7390,
   "size": null,
-  "total": 7333
+  "total": 7390
  },
  "std_15013199": {
   "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "SHLTR_NM",
    "LEGALDONG_NM",
@@ -725,7 +725,7 @@
  },
  "std_15017319": {
   "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "BCYCL_LEND_NM",
    "BCYCL_LEND_SE",
@@ -763,8 +763,8 @@
   "total": 1520
  },
  "std_15017323": {
-  "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "FCLTY_NM",
    "FCLTY_TYPE",
@@ -794,7 +794,7 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
   "modified": "2026-09-03",
@@ -802,19 +802,19 @@
    "FCLTY_NM": 0.0,
    "RDNMADR|LNMADR": 0.0
   },
-  "rows": 1070,
+  "rows": 1073,
   "size": null,
-  "total": 1070
+  "total": 1073
  },
  "std_15021108": {
-  "last_stop": "2026-11-30",
+  "last_stop": "2026-12-07",
   "last_stop_why": [
    "빌드 자동화 없음"
   ]
  },
  "std_15021137": {
   "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "HP_CNTER_NM",
    "HP_CNTER_SE",
@@ -856,7 +856,7 @@
  },
  "std_15021138": {
   "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "CNTER_NM",
    "CNTER_SE",
@@ -897,7 +897,7 @@
  },
  "std_15025449": {
   "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "SHELTER_NM",
    "SHELTER_TYPE",
@@ -944,7 +944,7 @@
  },
  "std_15025450": {
   "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "CTPRVN_NM",
    "SIGNGU_NM",
@@ -989,8 +989,8 @@
   "total": 2631
  },
  "std_15034531": {
-  "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "BSSH_NM",
    "BSSH_NM_CODE",
@@ -1022,7 +1022,7 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
   "modified": "2026-09-16",
@@ -1030,13 +1030,13 @@
    "BSSH_NM": 0.0,
    "RDNMADR|LNMADR": 0.0
   },
-  "rows": 1585,
+  "rows": 1550,
   "size": null,
-  "total": 1585
+  "total": 1550
  },
  "std_15114146": {
-  "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "CTPV_NM",
    "SGG_NM",
@@ -1051,21 +1051,21 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-25",
+  "modified": "2026-12-01",
   "nulls": {
    "LAR_WAS_NM": 0.0,
    "SGG_NM": 0.0
   },
-  "rows": 23186,
+  "rows": 23499,
   "size": null,
-  "total": 23186
+  "total": 23499
  },
  "std_15129438": {
-  "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "CNTR_NM",
    "CTPV_NM",
@@ -1086,21 +1086,21 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-27",
+  "modified": "2026-12-01",
   "nulls": {
    "CNTR_NM": 0.0,
    "LCTN_ROAD_NM|LCTN_LOTNO_ADDR": 0.0
   },
-  "rows": 2570,
+  "rows": 2568,
   "size": null,
-  "total": 2570
+  "total": 2568
  },
  "std_15129445": {
-  "applied": "2026-11-23",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "INSTL_PLC_NM",
    "CTPV_NM",
@@ -1117,21 +1117,21 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-23",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-17",
+  "modified": "2026-12-03",
   "nulls": {
    "INSTL_PLC_NM": 0.0,
    "LCTN_ROAD_NM|LCTN_LOTNO_ADDR": 0.0
   },
-  "rows": 8121,
+  "rows": 8122,
   "size": null,
-  "total": 8121
+  "total": 8122
  },
  "std_15129447": {
-  "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "INSTL_PLC_NM",
    "CTPV_NM",
@@ -1152,21 +1152,21 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-23",
+  "modified": "2026-12-01",
   "nulls": {
    "INSTL_PLC_NM": 0.0,
    "LCTN_ROAD_NM|LCTN_LOTNO_ADDR": 0.0
   },
-  "rows": 14424,
+  "rows": 14604,
   "size": null,
-  "total": 14424
+  "total": 14604
  },
  "std_15139207": {
-  "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "INSTL_PLC_NM",
    "CTPV_NM",
@@ -1184,21 +1184,21 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-24",
+  "modified": "2026-12-03",
   "nulls": {
    "INSTL_PLC_NM": 0.0,
    "LCTN_ROAD_NM_ADDR|LCTN_LOTNO_ADDR": 0.0
   },
-  "rows": 12191,
+  "rows": 12509,
   "size": null,
-  "total": 12191
+  "total": 12509
  },
  "std_15139214": {
-  "applied": "2026-11-30",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "MNG_NO",
    "INSTL_PLC_NM",
@@ -1216,21 +1216,21 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-23",
+  "modified": "2026-12-01",
   "nulls": {
    "INSTL_PLC_NM": 0.0,
    "LCTN_ROAD_NM_ADDR|LCTN_LOTNO_ADDR": 0.0
   },
-  "rows": 16051,
+  "rows": 15990,
   "size": null,
-  "total": 16051
+  "total": 15990
  },
  "std_15155673": {
-  "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "applied": "2026-12-07",
+  "checked": "2026-12-07",
   "columns": [
    "INSTL_PLC_NM",
    "DTL_PSTN_CN",
@@ -1249,10 +1249,10 @@
    "INSTT_NM"
   ],
   "encoding": "json",
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-07",
   "last_stop": null,
   "last_stop_why": null,
-  "modified": "2026-11-02",
+  "modified": "2026-12-03",
   "nulls": {
    "INSTL_PLC_NM": 0.0,
    "LCTN_ROAD_NM_ADDR|LCTN_LOTNO_ADDR": 0.0
@@ -1263,7 +1263,7 @@
  },
  "std_15155678": {
   "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "RTAREA_NM",
    "LCTN_ROAD_NM_ADDR",
@@ -1301,7 +1301,7 @@
  },
  "std_15155700": {
   "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "PRGRM_NM",
    "PRGRM_CN",
@@ -1341,7 +1341,7 @@
  },
  "std_15155702": {
   "applied": "2026-11-03",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "columns": [
    "INST_NM",
    "CTPV_NM",
