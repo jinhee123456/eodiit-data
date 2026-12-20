@@ -1,1 +1,0 @@
-window.EO_P=window.EO_P||{};(EO_P.C02E=EO_P.C02E||{})["3110000"]=[{"id":"ci409841","n":"은평, 로컬 기록의 발견: 산(山)을 읽는 밤","k":"행사/축제","pl":"구산동도서관마을 3층 힐링캠프","ps":"2026-12-11","pe":"2026-12-11","url":"https://www.efac.or.kr/page08/sub01.php?type=view&amp;uid=5500","img":"http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/21c7df35762c4b04be8c9596ca4bbd55.jpg","s":"ci"}];
